@@ -27,6 +27,13 @@
       "seam": "void.json",
       "direction": "outbound",
       "note": "Reads this manifest to build the family compatibility matrix."
+    },
+    {
+      "name": "voidfruta",
+      "kind": "runtime",
+      "seam": "invocation contract",
+      "direction": "inbound",
+      "note": "The family's other AI project, a neighbour rather than a layer. Fruta's flies will call models through Bicho's invocation contract (answer + provenance, refusal as a value) when Bicho's remote backend exists; Fruta keeps selection and keys and never runs a model in-process. Nothing links."
     }
   ],
 
